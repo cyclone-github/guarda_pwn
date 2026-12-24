@@ -55,7 +55,7 @@ type GuardaHash struct {
 }
 
 func versionFunc() {
-	fmt.Fprintln(os.Stderr, "Cyclone's Guarda Wallet Decryptor v0.2.0; 2026-03-05\nhttps://github.com/cyclone-github/guarda_pwn\n")
+	fmt.Fprint(os.Stderr, "Cyclone's Guarda Wallet Decryptor v0.2.0; 2026-03-05\nhttps://github.com/cyclone-github/guarda_pwn\n\n")
 }
 
 func helpFunc() {
